@@ -5,6 +5,14 @@
     {
       "AbsoluteMoniker": "D:0:0:{7747F414-95A0-4743-818B-847CA7C5E060}|modul8_103082400035\\modul8_103082400035.csproj|c:\\users\\computer\\source\\repos\\modul8_103082400035\\modul8_103082400035\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7747F414-95A0-4743-818B-847CA7C5E060}|modul8_103082400035\\modul8_103082400035.csproj|solutionrelative:modul8_103082400035\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7747F414-95A0-4743-818B-847CA7C5E060}|modul8_103082400035\\modul8_103082400035.csproj|c:\\users\\computer\\source\\repos\\modul8_103082400035\\modul8_103082400035\\banktransferconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7747F414-95A0-4743-818B-847CA7C5E060}|modul8_103082400035\\modul8_103082400035.csproj|solutionrelative:modul8_103082400035\\banktransferconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7747F414-95A0-4743-818B-847CA7C5E060}|modul8_103082400035\\modul8_103082400035.csproj|c:\\users\\computer\\source\\repos\\modul8_103082400035\\modul8_103082400035\\bank_transfer_config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7747F414-95A0-4743-818B-847CA7C5E060}|modul8_103082400035\\modul8_103082400035.csproj|solutionrelative:modul8_103082400035\\bank_transfer_config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,8 +22,34 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "bank_transfer_config.json",
+              "DocumentMoniker": "C:\\Users\\COMPUTER\\source\\repos\\modul8_103082400035\\modul8_103082400035\\bank_transfer_config.json",
+              "RelativeDocumentMoniker": "modul8_103082400035\\bank_transfer_config.json",
+              "ToolTip": "C:\\Users\\COMPUTER\\source\\repos\\modul8_103082400035\\modul8_103082400035\\bank_transfer_config.json",
+              "RelativeToolTip": "modul8_103082400035\\bank_transfer_config.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-29T01:23:45.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BankTransferConfig.cs",
+              "DocumentMoniker": "C:\\Users\\COMPUTER\\source\\repos\\modul8_103082400035\\modul8_103082400035\\BankTransferConfig.cs",
+              "RelativeDocumentMoniker": "modul8_103082400035\\BankTransferConfig.cs",
+              "ToolTip": "C:\\Users\\COMPUTER\\source\\repos\\modul8_103082400035\\modul8_103082400035\\BankTransferConfig.cs",
+              "RelativeToolTip": "modul8_103082400035\\BankTransferConfig.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAA4wCwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T01:23:13.464Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -24,7 +58,7 @@
               "RelativeDocumentMoniker": "modul8_103082400035\\Program.cs",
               "ToolTip": "C:\\Users\\COMPUTER\\source\\repos\\modul8_103082400035\\modul8_103082400035\\Program.cs",
               "RelativeToolTip": "modul8_103082400035\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEYAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-29T01:18:04.084Z",
               "EditorCaption": ""
